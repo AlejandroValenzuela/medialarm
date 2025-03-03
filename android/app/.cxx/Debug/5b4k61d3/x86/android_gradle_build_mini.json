@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "C:\\Users\\felip\\Downloads\\flutter_windows_3.27.4-stable\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\felip\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\flutterproyect\\medialarm funcionando v3 - copia\\flutter_medialarmv2\\android\\app\\.cxx\\Debug\\5b4k61d3\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\felip\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\flutterproyect\\medialarm funcionando v3 - copia\\flutter_medialarmv2\\android\\app\\.cxx\\Debug\\5b4k61d3\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

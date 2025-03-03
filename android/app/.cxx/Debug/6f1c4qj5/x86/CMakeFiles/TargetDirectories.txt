@@ -1,0 +1,2 @@
+C:/flutterproyect/medialarm funcionando v3 - copia/flutter_medialarmv2/android/app/.cxx/Debug/6f1c4qj5/x86/CMakeFiles/edit_cache.dir
+C:/flutterproyect/medialarm funcionando v3 - copia/flutter_medialarmv2/android/app/.cxx/Debug/6f1c4qj5/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,10 @@
+{
+  "appTitle": "MediAlarm",
+  "homeTitle": "Inicio",
+  "calendarTitle": "Calendario de Medicamentos",
+  "addMedicine": "Agregar Medicamento",
+  "editMedicine": "Editar Medicamento",
+  "saveMedicine": "Guardar Medicamento",
+  "deleteMedicine": "Eliminar",
+  "noMedicine": "No hay medicamentos para este día."
+}

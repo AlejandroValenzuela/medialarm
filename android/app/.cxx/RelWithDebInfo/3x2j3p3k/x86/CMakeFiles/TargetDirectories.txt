@@ -1,0 +1,2 @@
+C:/flutterproyect/medialarm/medialarm/android/app/.cxx/RelWithDebInfo/3x2j3p3k/x86/CMakeFiles/edit_cache.dir
+C:/flutterproyect/medialarm/medialarm/android/app/.cxx/RelWithDebInfo/3x2j3p3k/x86/CMakeFiles/rebuild_cache.dir
