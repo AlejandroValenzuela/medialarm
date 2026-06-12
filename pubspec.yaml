@@ -1,0 +1,43 @@
+name: notificame
+description: "NOTIFICAME - Tu recordatorio a la hora"
+publish_to: 'none'
+
+version: 2.0.2+2 # Incrementa el código de versión y el nombre de versión
+
+environment:
+  sdk: ">=3.6.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: # ✅ Soporte para localización en Flutter
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^18.0.1
+  permission_handler: ^11.0.1
+  table_calendar: ^3.0.9
+  intl: ^0.19.0 # ✅ Para manejar fechas en distintos idiomas
+  timezone: ^0.10.0
+  url_launcher: ^6.2.5
+  logging: ^1.0.0 # Añadir la dependencia de logging
+  google_mobile_ads: ^5.1.2 # Añadir la dependencia de google_mobile_ads
+  webview_flutter: ^4.0.0 # Añadir la dependencia de webview_flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - medialarm/assets/images/logo.png
+    
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo.png"  # Versión transparente para iconos adaptables
+  remove_alpha_ios: true
